@@ -1,2 +1,1 @@
-# devops-portfolio
-DevOps/DevSecOps Public Portfolio
+# DevOps Portfolio
